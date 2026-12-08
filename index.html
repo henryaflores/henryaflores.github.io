@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henry A. Flores | AI for Health Researcher</title>
+<meta name="claude:search" content="Bilingual personal portfolio website of a PhD student in computer science who researches AI for health and non-invasive glucose monitoring. Visitors read about his research projects, awards, publications and career path, and switch between English and Spanish. Clean editorial layout with event photos and a timeline.">
+<meta name="description" content="Henry A. Flores R. PhD student in Computer Science at Kennesaw State University researching AI-driven, non-invasive health monitoring with wearable and IoT sensors. Former cybercrime prosecutor.">
+<meta property="og:title" content="Henry A. Flores | AI for Health Researcher">
+<meta property="og:description" content="PhD student in Computer Science at KSU. Non-invasive glucose monitoring, wearable sensors, AI for health.">
+<meta property="og:image" content="assets/img/headshot.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23e9b949' text-anchor='middle'%3EHF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14213d; --text:#2b3245; --muted:#5d6577; --line:#e3e6ee;
+  --bg:#fbfaf7; --surface:#ffffff; --soft:#f2f1ec;
+  --accent:#c9921b; --accent-soft:#fbf1da; --link:#1f4e8c;
+  --radius:14px; --max:1080px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ink:#f1f3f8; --text:#d5d9e3; --muted:#9aa2b4; --line:#2b3242;
+    --bg:#0f1420; --surface:#161d2c; --soft:#1b2335;
+    --accent:#e9b949; --accent-soft:#2c2614; --link:#8fb6ef;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--ink);line-height:1.15;margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+@media(min-width:720px){.wrap{padding:0 28px}}
+
+/* language toggle */
+html[data-lang="en"] [lang="es"]{display:none!important}
+html[data-lang="es"] [lang="en"]{display:none!important}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:600;color:var(--ink);text-decoration:none;font-size:1.1rem;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+.nav ul a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500}
+.nav ul a:hover{color:var(--ink)}
+@media(min-width:880px){.nav ul{display:flex}}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-shrink:0}
+.lang button{border:0;background:transparent;color:var(--muted);font:600 .8rem Inter,sans-serif;padding:6px 12px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.35fr .9fr}.hero{padding:88px 0 64px}}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.hero h1{font-size:clamp(2.3rem,6vw,3.6rem);font-weight:700;letter-spacing:-.01em}
+.hero .tag{font-size:1.15rem;color:var(--muted);margin:18px 0 26px;max-width:36em}
+.hero .tag strong{color:var(--text);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn svg{width:16px;height:16px}
+.portrait{position:relative;max-width:360px;justify-self:center;width:100%}
+.portrait img{border-radius:22px;aspect-ratio:1/1;width:100%;height:auto;object-fit:cover;box-shadow:0 24px 60px -30px rgba(20,33,61,.55)}
+.badge{position:absolute;left:-10px;bottom:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.82rem;box-shadow:0 10px 30px -16px rgba(0,0,0,.35);max-width:230px}
+.badge b{display:block;color:var(--ink);font-size:.9rem}
+@media(max-width:480px){.badge{left:8px}}
+
+/* stats */
+.hero .wrap.statswrap{display:block;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:8px}
+@media(min-width:720px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--surface);padding:18px 20px}
+.stat .n{font-family:Fraunces,Georgia,serif;font-size:1.8rem;font-weight:600;color:var(--ink)}
+.stat .l{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+.sec-head{margin-bottom:28px;max-width:44em}
+.sec-head h2{font-size:clamp(1.7rem,3.5vw,2.2rem)}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.about-grid{display:grid;gap:28px}
+@media(min-width:820px){.about-grid{grid-template-columns:1.4fr 1fr}}
+.about-grid p{margin:0 0 14px}
+.facts{background:var(--soft);border-radius:var(--radius);padding:22px}
+.facts dl{margin:0;display:grid;gap:12px}
+.facts dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+.facts dd{margin:2px 0 0;color:var(--ink);font-weight:500}
+
+/* projects */
+.projects{display:grid;gap:22px}
+@media(min-width:760px){.projects{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.25rem}
+.card p{margin:0;color:var(--text);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chip{font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--muted)}
+.chip.win{background:var(--accent-soft);color:var(--accent)}
+.card.text-only .body{padding-top:24px}
+.card .kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);font-weight:600}
+
+/* awards */
+.awards{display:grid;gap:14px}
+@media(min-width:760px){.awards{grid-template-columns:repeat(3,1fr)}}
+.award{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.award .yr{font-family:Fraunces,Georgia,serif;font-size:1.5rem;color:var(--accent);font-weight:600}
+.award h3{font-size:1.05rem;margin:6px 0 6px;font-family:Inter,sans-serif;font-weight:600}
+.award p{margin:0;font-size:.88rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr)}}
+.gallery figure{margin:0}
+.gallery img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.gallery figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+
+/* pubs */
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pub{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;display:grid;gap:4px}
+.pub .t{font-weight:600;color:var(--ink)}
+.pub .m{font-size:.88rem;color:var(--muted)}
+.status{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 9px;border-radius:999px;margin-right:6px;background:var(--soft);color:var(--muted)}
+.status.ok{background:var(--accent-soft);color:var(--accent)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:6px}
+.timeline li{position:relative;padding:0 0 26px 24px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.timeline .when{font-size:.8rem;color:var(--muted);font-weight:600}
+.timeline h3{font-family:Inter,sans-serif;font-size:1.02rem;font-weight:600;margin:2px 0}
+.timeline p{margin:0;font-size:.92rem}
+.two{display:grid;gap:36px}
+@media(min-width:880px){.two{grid-template-columns:1fr 1fr}}
+.two h3.col{font-family:Fraunces,Georgia,serif;font-size:1.3rem;margin-bottom:18px}
+
+/* contact */
+.contact{background:var(--ink);color:#e7eaf2;border-radius:22px;padding:38px 28px;display:grid;gap:20px}
+.contact h2{color:#fff}
+.contact p{margin:0;color:#c3c9d6}
+.contact .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.contact .btn.primary{background:var(--accent);border-color:var(--accent);color:#14213d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .contact{background:#1d2740}}
+
+/* ---- colour bands ---- */
+section{border-top:0}
+.band-white{background:var(--surface)}
+.band-soft{background:var(--soft)}
+.band-dark{background:radial-gradient(1100px 480px at 85% -10%,#3d5f8a 0%,transparent 60%),linear-gradient(160deg,#243b5a 0%,#2c4768 55%,#22384f 100%);color:#d9deea}
+.band-dark h1,.band-dark h2,.band-dark h3{color:#fff}
+.band-dark .sec-head p,.band-dark .tag{color:#dbe4f2}
+.band-dark .tag strong{color:#fff}
+.band-dark .eyebrow{color:#e9b949}
+.band-dark .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+.band-dark .btn.primary{background:#e9b949;border-color:#e9b949;color:#14213d}
+.band-dark .stats{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.12)}
+.band-dark .stat{background:rgba(255,255,255,.04)}
+.band-dark .stat .n{color:#e9b949}
+.band-dark .stat .l{color:#dbe4f2}
+.band-dark .portrait img{box-shadow:0 30px 70px -30px rgba(0,0,0,.8);outline:1px solid rgba(255,255,255,.12)}
+.band-dark .badge{background:#fff;color:#2b3245;border:0}
+.band-dark .badge b{color:#14213d}
+.hero.band-dark{padding-bottom:72px}
+.band-dark .award{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}
+.band-dark .award p{color:#dbe4f2}
+.band-dark .award .yr{color:#e9b949}
+.band-dark .gallery figcaption{color:#d0dbec}
+.band-dark a{color:#f1c86a}
+header.nav{background:rgba(36,59,90,.96);border-bottom-color:rgba(255,255,255,.08)}
+.nav .brand{color:#fff}.nav .brand b{color:#e9b949}
+.nav ul a{color:#dbe4f2}.nav ul a:hover{color:#fff}
+.nav .lang{border-color:rgba(255,255,255,.25)}
+.nav .lang button{color:#dbe4f2}
+.nav .lang button[aria-pressed="true"]{background:#e9b949;color:#14213d}
+.band-soft .card,.band-soft .facts,.band-soft .pub{background:var(--surface)}
+.band-white .award{background:var(--soft);border-color:transparent}
+.award{border-top:3px solid var(--accent)!important}
+.band-white .facts{background:var(--soft)}
+.card{box-shadow:0 1px 2px rgba(20,33,61,.04),0 12px 32px -24px rgba(20,33,61,.35)}
+.pub{border-left:3px solid var(--accent)}
+.contact{background:linear-gradient(135deg,#243b5a,#30507a)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Henry <b>A.</b> Flores</a>
+    <ul>
+      <li><a href="#about"><span lang="en">About</span><span lang="es">Sobre mí</span></a></li>
+      <li><a href="#research"><span lang="en">Research</span><span lang="es">Investigación</span></a></li>
+      <li><a href="#awards"><span lang="en">Awards</span><span lang="es">Premios</span></a></li>
+      <li><a href="#publications"><span lang="en">Publications</span><span lang="es">Publicaciones</span></a></li>
+      <li><a href="#path"><span lang="en">Path</span><span lang="es">Trayectoria</span></a></li>
+      <li><a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero band-dark">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span lang="en">PhD Student · Computer Science · Kennesaw State University</span><span lang="es">Estudiante de PhD · Ciencias de la Computación · Kennesaw State University</span></span>
+      <h1>Henry A. Flores R.</h1>
+      <p class="tag">
+        <span lang="en">I build <strong>AI-driven, non-invasive health monitoring</strong> with wearable and IoT sensors, from needle-free glucose sensing to gait analysis. Before research, I spent <strong>20+ years in criminal and cybercrime law</strong> and university teaching.</span>
+        <span lang="es">Desarrollo <strong>monitoreo de salud no invasivo con IA</strong>, sensores portátiles e IoT, desde la medición de glucosa sin agujas hasta el análisis de la marcha. Antes de investigar, dediqué <strong>más de 20 años al derecho penal y los delitos informáticos</strong> y a la docencia universitaria.</span>
+      </p>
+      <div class="btns">
+        <a class="btn primary" href="#research"><span lang="en">See my research</span><span lang="es">Ver mi investigación</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/hflores30/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="assets/img/headshot.jpg" alt="Henry A. Flores" width="600" height="600">
+      <div class="badge"><b><span lang="en">🥈 2nd Place, AI.Health Demo</span><span lang="es">🥈 2.º lugar, Demo AI.Health</span></b><span lang="en">Empathetic AI for Health Symposium, Emory University, Dec 2026</span><span lang="es">Empathetic AI for Health Symposium, Emory University, dic. 2026</span></div>
+    </div>
+  </div>
+  <div class="wrap statswrap">
+    <div class="stats">
+      <div class="stat"><div class="n">20+</div><div class="l"><span lang="en">years in law &amp; cybercrime</span><span lang="es">años en derecho y delitos informáticos</span></div></div>
+      <div class="stat"><div class="n">15+</div><div class="l"><span lang="en">years as a university professor</span><span lang="es">años como profesor universitario</span></div></div>
+      <div class="stat"><div class="n">4.0</div><div class="l"><span lang="en">GPA, M.S. in Information Technology</span><span lang="es">GPA, maestría en Tecnologías de la Información</span></div></div>
+      <div class="stat"><div class="n">2</div><div class="l"><span lang="en">research awards (2025–2026)</span><span lang="es">premios de investigación (2025–2026)</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="band-white">
+  <div class="wrap">
+    <div class="sec-head"><h2><span lang="en">About</span><span lang="es">Sobre mí</span></h2></div>
+    <div class="about-grid">
+      <div>
+        <p lang="en">I am a PhD student in Computer Science and a Graduate Research Assistant in the IoT as a Service lab at Kennesaw State University, advised by Dr. María Valero. My research asks how AI and low-cost sensors can make health monitoring less invasive and more human, with a focus on glucose and people living with or at risk of diabetes.</p>
+        <p lang="es">Soy estudiante de PhD en Ciencias de la Computación y Asistente de Investigación en el laboratorio IoT as a Service de Kennesaw State University, bajo la dirección de la Dra. María Valero. Mi investigación busca que la IA y los sensores de bajo costo hagan el monitoreo de salud menos invasivo y más humano, con foco en la glucosa y en las personas que viven con diabetes o tienen riesgo de desarrollarla.</p>
+        <p lang="en">My path is not a typical one. I am a computer engineer and a lawyer. For twelve years I was a prosecutor in Venezuela specializing in cybercrime, and for more than fifteen I taught computing, forensics and law at the university level. I also led software projects as a Project Manager. In 2024 I moved to the United States with my family to start over in research.</p>
+        <p lang="es">Mi camino no es el típico. Soy ingeniero en computación y abogado. Durante doce años fui fiscal en Venezuela especializado en delitos informáticos, y por más de quince años enseñé computación, informática forense y derecho en la universidad. También dirigí proyectos de software como Project Manager. En 2024 me mudé a Estados Unidos con mi familia para empezar de nuevo en la investigación.</p>
+        <p lang="en">That mix lets me look at technology with an eye on impact, security and ethics, not only on accuracy.</p>
+        <p lang="es">Esa combinación me permite ver la tecnología con atención al impacto, la seguridad y la ética, no solo a la precisión.</p>
+      </div>
+      <aside class="facts">
+        <dl>
+          <div><dt><span lang="en">Now</span><span lang="es">Actualmente</span></dt><dd><span lang="en">PhD in Computer Science, KSU (since Aug 2026)</span><span lang="es">PhD en Ciencias de la Computación, KSU (desde ago. 2026)</span></dd></div>
+          <div><dt><span lang="en">Lab</span><span lang="es">Laboratorio</span></dt><dd>IoT as a Service · Dr. María Valero</dd></div>
+          <div><dt><span lang="en">Focus</span><span lang="es">Áreas</span></dt><dd><span lang="en">AI for health · Wearables · Non-invasive glucose sensing · Signal processing</span><span lang="es">IA para la salud · Wearables · Medición no invasiva de glucosa · Procesamiento de señales</span></dd></div>
+          <div><dt><span lang="en">Tools</span><span lang="es">Herramientas</span></dt><dd>Python · TensorFlow · Computer Vision · Raspberry Pi · SQL</dd></div>
+          <div><dt><span lang="en">Service</span><span lang="es">Servicio</span></dt><dd><span lang="en">Secretary, Owl Research Hive (KSU)</span><span lang="es">Secretario, Owl Research Hive (KSU)</span></dd></div>
+          <div><dt><span lang="en">Languages</span><span lang="es">Idiomas</span></dt><dd><span lang="en">Spanish (native) · English (professional)</span><span lang="es">Español (nativo) · Inglés (profesional)</span></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" class="band-soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span lang="en">Research &amp; projects</span><span lang="es">Investigación y proyectos</span></h2>
+      <p><span lang="en">Work done in the IoT as a Service lab at Kennesaw State University.</span><span lang="es">Trabajo realizado en el laboratorio IoT as a Service de Kennesaw State University.</span></p>
+    </div>
+    <div class="projects">
+      <article class="card">
+        <img src="assets/img/glucocheck-table.jpg" alt="GlucoCheck demo station with the sensing device, a monitor showing the app, and flyers" loading="lazy">
+        <div class="body">
+          <span class="kicker"><span lang="en">Georgia Research Alliance–sponsored</span><span lang="es">Patrocinado por la Georgia Research Alliance</span></span>
+          <h3>GlucoCheck: Needle-Free Glucose Monitoring</h3>
+          <p lang="en">An app and sensing device that bring glucose, meals and nutrition together in one place, with AI support. I built the device hardware (Raspberry Pi, camera and IR LED ring) and presented its live demo.</p>
+          <p lang="es">Una app y un dispositivo que reúnen glucosa, comidas y nutrición en un solo lugar, con apoyo de IA. Construí el hardware del dispositivo (Raspberry Pi, cámara y anillo de LED infrarrojo) y presenté su demo en vivo.</p>
+          <div class="chips"><span class="chip win"><span lang="en">🥈 2nd place, Emory AI.Health 2026</span><span lang="es">🥈 2.º lugar, Emory AI.Health 2026</span></span><span class="chip">PechaKucha KSU 2026</span><span class="chip">Raspberry Pi</span><span class="chip">Computer Vision</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/img/cday-poster.jpg" alt="Henry Flores next to his poster on gait patterns and glucose at KSU C-Day" loading="lazy" style="object-position:center 30%">
+        <div class="body">
+          <span class="kicker"><span lang="en">Pilot study · KSU C-Day, Fall 2026</span><span lang="es">Estudio piloto · KSU C-Day, otoño 2026</span></span>
+          <h3>Linking Gait Patterns to Acute Glucose Dynamics</h3>
+          <p lang="en">Does the way we walk change when glucose changes within a few hours? Ten adults walked every 20 minutes after a glucose drink while wearing Noraxon motion sensors and a Dexcom G7 monitor. An exploratory study that sets up a larger follow-up.</p>
+          <p lang="es">¿Cambia nuestra forma de caminar cuando la glucosa cambia en pocas horas? Diez adultos caminaron cada 20 minutos después de una bebida de glucosa, con sensores de movimiento Noraxon y un monitor Dexcom G7. Es un estudio exploratorio que prepara un estudio más grande.</p>
+          <div class="chips"><span class="chip">Wearables</span><span class="chip">CGM</span><span class="chip">Python</span><span class="chip"><span lang="en">Data analysis</span><span lang="es">Análisis de datos</span></span></div>
+        </div>
+      </article>
+      <article class="card text-only">
+        <div class="body">
+          <span class="kicker">IEEE-EMBS BHI 2025 · Best Poster Award</span>
+          <h3><span lang="en">CNN-Based Spectroscopy for Non-Invasive Glucose Sensing</span><span lang="es">Espectroscopía con CNN para medir glucosa sin agujas</span></h3>
+          <p lang="en">A hybrid convolutional neural network that combines Fourier and texture (GLCM) features from short-wave infrared images. It reached 4.82% mean absolute percentage error and 100% of readings in the clinically safe Zone A at 650 nm.</p>
+          <p lang="es">Una red neuronal convolucional híbrida que combina características de Fourier y de textura (GLCM) a partir de imágenes de infrarrojo de onda corta. Alcanzó un error porcentual absoluto medio de 4,82 % y el 100 % de las lecturas en la Zona A, clínicamente segura, a 650 nm.</p>
+          <div class="chips"><span class="chip win">Best Poster</span><span class="chip">TensorFlow</span><span class="chip">Deep Learning</span></div>
+        </div>
+      </article>
+      <article class="card text-only">
+        <div class="body">
+          <span class="kicker"><span lang="en">Systematic review · in preparation</span><span lang="es">Revisión sistemática · en preparación</span></span>
+          <h3><span lang="en">EEG Signals for Detecting Dysglycemia</span><span lang="es">Señales EEG para detectar disglucemia</span></h3>
+          <p lang="en">A systematic review of the evidence on whether brain activity measured with EEG can serve as a non-invasive, accessible marker of high or low blood glucose.</p>
+          <p lang="es">Una revisión sistemática de la evidencia sobre si la actividad cerebral medida con EEG puede servir como un marcador no invasivo y accesible de glucosa alta o baja.</p>
+          <div class="chips"><span class="chip">EEG</span><span class="chip"><span lang="en">Signal processing</span><span lang="es">Procesamiento de señales</span></span><span class="chip"><span lang="en">Literature review</span><span lang="es">Revisión de literatura</span></span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards" class="band-white">
+  <div class="wrap">
+    <div class="sec-head"><h2><span lang="en">Awards &amp; recognition</span><span lang="es">Premios y reconocimientos</span></h2></div>
+    <div class="awards">
+      <div class="award"><div class="yr">2026</div><h3><span lang="en">2nd Place, AI.Health Demonstration Session</span><span lang="es">2.º lugar, AI.Health Demonstration Session</span></h3><p><span lang="en">Empathetic AI for Health 4th Annual Symposium, Emory University. Top student demonstration for GlucoCheck.</span><span lang="es">Empathetic AI for Health 4th Annual Symposium, Emory University. Una de las mejores demostraciones estudiantiles, con GlucoCheck.</span></p></div>
+      <div class="award"><div class="yr">2026</div><h3><span lang="en">Outstanding Student Award</span><span lang="es">Outstanding Student Award</span></h3><p><span lang="en">M.S. in Information Technology, Kennesaw State University (GPA 4.0).</span><span lang="es">Maestría en Tecnologías de la Información, Kennesaw State University (GPA 4.0).</span></p></div>
+      <div class="award"><div class="yr">2025</div><h3>Best Poster Award</h3><p><span lang="en">IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI 2025).</span><span lang="es">IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI 2025).</span></p></div>
+    </div>
+    <div class="gallery">
+      <figure><img src="assets/img/emory-award.jpg" alt="Henry Flores holding the AI.Health Demonstration Session award certificate" loading="lazy"><figcaption><span lang="en">Emory AI.Health Symposium, Dec 2026</span><span lang="es">Emory AI.Health Symposium, dic. 2026</span></figcaption></figure>
+      <figure><img src="assets/img/glucocheck-demo.jpg" alt="Henry Flores at the GlucoCheck demo table" loading="lazy"><figcaption><span lang="en">GlucoCheck live demo</span><span lang="es">Demo en vivo de GlucoCheck</span></figcaption></figure>
+      <figure><img src="assets/img/emory-symposium.jpg" alt="Henry Flores in front of the Empathetic AI for Health symposium screen" loading="lazy" style="object-position:80% center"><figcaption>Empathetic AI for Health · Emory University</figcaption></figure>
+      <figure><img src="assets/img/cday-poster.jpg" alt="Henry Flores at KSU C-Day with his poster" loading="lazy"><figcaption>KSU C-Day, <span lang="en">Fall 2026</span><span lang="es">otoño 2026</span></figcaption></figure>
+    </div>
+    <p style="margin-top:22px"><a href="https://www.kennesaw.edu/news/stories/2026/from-criminal-law-to-healthcare-research-ksu-grad.php" target="_blank" rel="noopener"><span lang="en">Read the KSU News story: “From criminal law to healthcare research” →</span><span lang="es">Lee el artículo de KSU News: “From criminal law to healthcare research” →</span></a></p>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications" class="band-soft">
+  <div class="wrap">
+    <div class="sec-head"><h2><span lang="en">Publications</span><span lang="es">Publicaciones</span></h2></div>
+    <ul class="pubs">
+      <li class="pub"><span class="t">Reliable Noninvasive Glucose Sensing via CNN-Based Spectroscopy</span><span class="m"><span class="status ok">Best Poster</span>E. A. Belfarsi, <b>H. Flores</b>; advisor M. Valero · IEEE-EMBS BHI 2025 · <a href="https://openreview.net/forum?id=sMR5i8KLnR" target="_blank" rel="noopener">OpenReview</a></span></li>
+      <li class="pub"><span class="t">Acceptability and Perceived Nutrition Awareness of an AI-Based Image-Driven Dietary Application in a Hispanic/Latino Cohort: Survey Study</span><span class="m"><span class="status"><span lang="en">Under revision</span><span lang="es">En revisión</span></span><b>H. Flores</b>, M. Valero, V. Nino, K. Ingram · JMIR Human Factors</span></li>
+      <li class="pub"><span class="t">Calibration-Enhanced Multimodal Framework for Non-Invasive Glucose Monitoring: An In-Vivo Validation</span><span class="m"><span class="status"><span lang="en">In preparation</span><span lang="es">En preparación</span></span>E. A. Belfarsi, <b>H. Flores</b>, M. Valero, V. Nino, K. Ingram</span></li>
+      <li class="pub"><span class="t">Linking Gait Patterns to Acute Glucose Dynamics Using Wearable Sensors</span><span class="m"><span class="status"><span lang="en">Poster</span><span lang="es">Póster</span></span><b>H. Flores</b>, A. Reshad, M. Valero, V. Nino · KSU C-Day, Fall 2026</span></li>
+      <li class="pub"><span class="t">Advances in Non-Invasive Glucose Sensing: A Comprehensive In Vitro Analysis</span><span class="m">E. A. Belfarsi, <b>H. Flores</b>; advisor M. Valero · Kennesaw State University, 2025 · <a href="https://digitalcommons.kennesaw.edu/undergradsymposiumksu/spring2025/spring2025/257/" target="_blank" rel="noopener">Digital Commons</a></span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PATH -->
+<section id="path" class="band-white">
+  <div class="wrap">
+    <div class="sec-head"><h2><span lang="en">Path</span><span lang="es">Trayectoria</span></h2><p><span lang="en">From the courtroom and the classroom to the research lab.</span><span lang="es">Del tribunal y el aula al laboratorio de investigación.</span></p></div>
+    <div class="two">
+      <div>
+        <h3 class="col"><span lang="en">Experience</span><span lang="es">Experiencia</span></h3>
+        <ul class="timeline">
+          <li><span class="when"><span lang="en">Jan 2025 – Present</span><span lang="es">Ene. 2025 – actualidad</span></span><h3><span lang="en">Graduate Research Assistant</span><span lang="es">Asistente de Investigación de Posgrado</span></h3><p>Kennesaw State University · IoT as a Service lab</p></li>
+          <li><span class="when"><span lang="en">Nov 2022 – Dec 2024</span><span lang="es">Nov. 2022 – dic. 2024</span></span><h3>Project Manager</h3><p><span lang="en">EmQu (Mexico, remote). Led cloud, mobile and hardware projects (Fortres, PlayKout).</span><span lang="es">EmQu (México, remoto). Dirigí proyectos de nube, móviles y hardware (Fortres, PlayKout).</span></p></li>
+          <li><span class="when"><span lang="en">Mar 2016 – Dec 2024</span><span lang="es">Mar. 2016 – dic. 2024</span></span><h3><span lang="en">Private Attorney, Criminal Law &amp; Cybercrime</span><span lang="es">Abogado, derecho penal y delitos informáticos</span></h3><p><span lang="en">Independent practice, Venezuela</span><span lang="es">Ejercicio independiente, Venezuela</span></p></li>
+          <li><span class="when"><span lang="en">Oct 2002 – Sep 2024</span><span lang="es">Oct. 2002 – sep. 2024</span></span><h3><span lang="en">University Professor</span><span lang="es">Profesor universitario</span></h3><p><span lang="en">UCAT, IESIP and the Táchira Bar Association. Computing, forensics, cybercrime and criminal procedure.</span><span lang="es">UCAT, IESIP y Colegio de Abogados del Táchira. Computación, informática forense, delitos informáticos y procedimiento penal.</span></p></li>
+          <li><span class="when"><span lang="en">Nov 2003 – Mar 2016</span><span lang="es">Nov. 2003 – mar. 2016</span></span><h3><span lang="en">Cybercrime Prosecutor</span><span lang="es">Fiscal de delitos informáticos</span></h3><p><span lang="en">Public Prosecutor's Office of Venezuela, Andes region. Faculty at the National School of Prosecutors.</span><span lang="es">Ministerio Público de Venezuela, región andina. Profesor de la Escuela Nacional de Fiscales.</span></p></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="col"><span lang="en">Education</span><span lang="es">Educación</span></h3>
+        <ul class="timeline">
+          <li><span class="when"><span lang="en">Aug 2026 – Present</span><span lang="es">Ago. 2026 – actualidad</span></span><h3><span lang="en">PhD in Computer Science</span><span lang="es">PhD en Ciencias de la Computación</span></h3><p>Kennesaw State University</p></li>
+          <li><span class="when">2025 – 2026</span><h3><span lang="en">M.S. in Information Technology (GPA 4.0)</span><span lang="es">Maestría en Tecnologías de la Información (GPA 4.0)</span></h3><p>Kennesaw State University</p></li>
+          <li><span class="when">2001 – 2005</span><h3><span lang="en">B.S. in Computer Engineering</span><span lang="es">Ingeniería en Informática</span></h3><p><span lang="en">UNET, Venezuela. Validated in Colombia.</span><span lang="es">UNET, Venezuela. Convalidado en Colombia.</span></p></li>
+          <li><span class="when">1998 – 2014</span><h3><span lang="en">Law degree and graduate specializations</span><span lang="es">Abogado y especializaciones de posgrado</span></h3><p><span lang="en">Bachelor of Laws (UCAT, validated in Colombia); specializations in criminal and tax law; master's degree from IUPOLC.</span><span lang="es">Abogado (UCAT, convalidado en Colombia); especializaciones en derecho penal y tributario; maestría del IUPOLC.</span></p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="band-white" style="border-top:0;padding-top:16px">
+  <div class="wrap">
+    <div class="contact">
+      <h2><span lang="en">Let's talk</span><span lang="es">Conversemos</span></h2>
+      <p><span lang="en">Open to research collaborations, speaking on AI and law, and conversations about digital health.</span><span lang="es">Abierto a colaboraciones de investigación, charlas sobre IA y derecho, y conversaciones sobre salud digital.</span></p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:henry.flores@gmail.com">henry.flores@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/hflores30/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band-soft" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <span>© 2026 Henry A. Flores R.</span>
+    <span>Marietta, Georgia, USA</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('[data-set-lang]');
+  function set(l){
+    root.setAttribute('data-lang',l); root.setAttribute('lang',l);
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.setLang===l?'true':'false')});
+    try{localStorage.setItem('hf-lang',l)}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('hf-lang')}catch(e){}
+  if(!saved){ saved=(navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'; }
+  set(saved);
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.setLang)})});
+})();
+</script>
+</body>
+</html>
